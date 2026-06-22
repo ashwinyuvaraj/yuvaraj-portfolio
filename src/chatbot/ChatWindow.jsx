@@ -59,7 +59,11 @@ export default function ChatWindow({ onClose }) {
     setInput('');
     setError(null);
 
-    const userMsg = { role: 'user', content: userText, id: Date.now() };
+    const userMsg = {
+    role: 'user',
+    content: userText,
+    id: crypto.randomUUID(),
+  };
     const updatedMessages = [...messages, userMsg];
     setMessages(updatedMessages);
     setIsLoading(true);
@@ -104,9 +108,10 @@ export default function ChatWindow({ onClose }) {
         bottom-24 right-6
         w-[360px] max-w-[calc(100vw-24px)]
         /* Mobile: full-width bottom sheet */
-        max-sm:bottom-0 max-sm:right-0 max-sm:left-0 max-sm:w-full max-sm:rounded-b-none
+        max-sm:bottom-0 max-sm:right-3 max-sm:left-3 max-sm:w-full max-sm:rounded-b-none
         /* Sizing */
-        h-[520px] max-sm:h-[80vh]
+        h-[520px]
+        max-sm:h-[80vh]
         /* Glassmorphism matching the portfolio */
         glass-panel
         flex flex-col overflow-hidden

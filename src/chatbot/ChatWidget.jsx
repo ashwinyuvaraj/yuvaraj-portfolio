@@ -15,8 +15,12 @@ export default function ChatWidget() {
     const handleEsc = (e) => {
       if (e.key === 'Escape' && isOpen) setIsOpen(false);
     };
+
     window.addEventListener('keydown', handleEsc);
-    return () => window.removeEventListener('keydown', handleEsc);
+
+    return () => {
+      window.removeEventListener('keydown', handleEsc);
+    };
   }, [isOpen]);
 
   // Trap scroll on mobile when open
@@ -24,17 +28,23 @@ export default function ChatWidget() {
     if (window.innerWidth < 640) {
       document.body.style.overflow = isOpen ? 'hidden' : '';
     }
+
     return () => {
       document.body.style.overflow = '';
     };
   }, [isOpen]);
 
-  const toggle = useCallback(() => setIsOpen((prev) => !prev), []);
-  const close = useCallback(() => setIsOpen(false), []);
+  const toggle = useCallback(() => {
+    setIsOpen((prev) => !prev);
+  }, []);
+
+  const close = useCallback(() => {
+    setIsOpen(false);
+  }, []);
 
   return (
     <>
-      {/* Backdrop — mobile only */}
+      {/* Mobile backdrop */}
       <AnimatePresence>
         {isOpen && (
           <div
@@ -45,13 +55,23 @@ export default function ChatWidget() {
         )}
       </AnimatePresence>
 
-      {/* Chat panel */}
+      {/* Chat window */}
       <AnimatePresence>
-        {isOpen && <ChatWindow key="chat-window" onClose={close} />}
+        {isOpen && (
+          <ChatWindow
+            key="chat-window"
+            onClose={close}
+          />
+        )}
       </AnimatePresence>
 
-      {/* Floating button — always visible */}
-      <ChatButton isOpen={isOpen} onClick={toggle} />
+      {/* Floating button - only show when closed */}
+      {!isOpen && (
+        <ChatButton
+          isOpen={isOpen}
+          onClick={toggle}
+        />
+      )}
     </>
   );
 }

@@ -148,6 +148,8 @@ exports.handler = async (event) => {
   }
 
   const apiKey = process.env.GEMINI_API_KEY;
+
+  console.log("API KEY EXISTS:", !!apiKey);
   if (!apiKey) {
     return { statusCode: 500, headers, body: JSON.stringify({ error: "Server configuration error" }) };
   }
