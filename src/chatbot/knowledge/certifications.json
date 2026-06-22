@@ -1,0 +1,35 @@
+{
+  "certifications": [
+    {
+      "title": "Artificial Intelligence Training Program",
+      "issuer": "Blend Vidya Edutech",
+      "domain": "AI/ML"
+    },
+    {
+      "title": "Networking Essentials",
+      "issuer": "Cisco",
+      "domain": "Networking"
+    },
+    {
+      "title": "Microsoft 365 Fundamentals",
+      "issuer": "Microsoft",
+      "domain": "Cloud/Productivity"
+    },
+    {
+      "title": "Microsoft 365 Advanced",
+      "issuer": "Microsoft",
+      "domain": "Cloud/Productivity"
+    },
+    {
+      "title": "MySQL",
+      "issuer": "Infosys Springboard",
+      "domain": "Database"
+    },
+    {
+      "title": "Introduction to IoT",
+      "issuer": "Simplilearn",
+      "domain": "IoT"
+    }
+  ],
+  "issuers": ["Blend Vidya Edutech", "Cisco", "Microsoft", "Infosys Springboard", "Simplilearn"]
+}

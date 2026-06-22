@@ -1,0 +1,73 @@
+{
+  "experience": [
+    {
+      "company": "Dreamdaa",
+      "role": "Administrative Manager",
+      "duration": "2024 – 2025",
+      "type": "Management",
+      "points": [
+        "Managed records for 400+ students",
+        "Coordinated operations across 5 colleges",
+        "Prepared weekly performance reports",
+        "Improved student confidence and communication skills"
+      ],
+      "highlight": "Led operations for 400+ students across 5 colleges"
+    },
+    {
+      "company": "QTL Agritech",
+      "role": "IoT Developer Intern",
+      "duration": "2024",
+      "type": "Internship",
+      "points": [
+        "Developed crop monitoring systems with IoT sensors",
+        "Built cloud-connected monitoring solutions for real farms",
+        "Led sensor integration projects for agricultural data collection"
+      ],
+      "highlight": "Built IoT systems for real-world agricultural monitoring"
+    },
+    {
+      "company": "UNITYR TECHLABS",
+      "role": "IoT Developer Intern",
+      "duration": "2023",
+      "type": "Internship",
+      "points": [
+        "Built AI and IoT solutions for embedded platforms",
+        "Worked across multiple embedded systems projects",
+        "Contributed to the Hydrabug autonomous boat development"
+      ],
+      "highlight": "First embedded systems internship — contributed to Hydrabug"
+    },
+    {
+      "company": "Grow Your Farms Pvt Ltd",
+      "role": "AI Intern",
+      "duration": "2024",
+      "type": "Internship",
+      "points": [
+        "Developed AI solutions for precision agriculture",
+        "Built prediction and monitoring systems",
+        "Collaborated directly with farmers to improve productivity"
+      ],
+      "highlight": "AI solutions for real-world farm productivity"
+    },
+    {
+      "company": "Cropfit - Thalavady Farmers Foundation",
+      "role": "AI & ML Intern",
+      "duration": "2024",
+      "type": "Internship",
+      "points": [
+        "Developed mobile application features for farmers",
+        "Worked on UI and farmer-centric design solutions",
+        "Integrated backend APIs and performed testing"
+      ],
+      "highlight": "Mobile app development for a farmer-focused platform"
+    }
+  ],
+  "totalInternships": "4+",
+  "timeline": [
+    { "year": "2021", "event": "Started B.Tech — AI & Data Science at Anna University" },
+    { "year": "2023", "event": "IoT Developer Intern at UNITYR TECHLABS" },
+    { "year": "2024", "event": "IoT Developer Intern at QTL Agritech" },
+    { "year": "2024", "event": "Hydrabug presented at TN Startup Thiruvizha" },
+    { "year": "2025", "event": "Graduated B.Tech with CGPA 7.61" }
+  ]
+}

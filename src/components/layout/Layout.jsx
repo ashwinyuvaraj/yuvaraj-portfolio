@@ -5,7 +5,7 @@ import MobileNav from './MobileNav';
 import PageTransition from './PageTransition';
 import ScrollToTop from '../ui/ScrollToTop';
 import Footer from './Footer';
-
+import ChatWidget from '../../chatbot/ChatWidget';
 export default function Layout() {
   const location = useLocation();
 
@@ -24,6 +24,7 @@ export default function Layout() {
         <Footer />
       </main>
       <ScrollToTop />
+      <ChatWidget />
     </div>
   );
 }

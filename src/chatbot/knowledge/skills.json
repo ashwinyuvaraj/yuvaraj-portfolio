@@ -1,0 +1,30 @@
+{
+  "skillGroups": [
+    {
+      "category": "Programming Languages",
+      "skills": ["Python", "JavaScript"]
+    },
+    {
+      "category": "Web Development",
+      "skills": ["HTML", "CSS", "React.js", "Tailwind CSS", "Node.js"]
+    },
+    {
+      "category": "AI & Machine Learning",
+      "skills": ["Machine Learning", "Deep Learning", "Computer Vision", "CNN", "TensorFlow", "PyTorch", "OpenCV", "YOLO", "Scikit-Learn", "Pandas", "NumPy"]
+    },
+    {
+      "category": "Embedded Systems & IoT",
+      "skills": ["Arduino", "ESP32", "STM32", "Raspberry Pi", "MQTT", "LoRa", "Bluetooth HC-05"]
+    },
+    {
+      "category": "Database",
+      "skills": ["MySQL"]
+    },
+    {
+      "category": "Tools & Platforms",
+      "skills": ["Git", "GitHub", "Linux", "VS Code", "Postman"]
+    }
+  ],
+  "primaryExpertise": ["Python", "Computer Vision", "ESP32", "Raspberry Pi", "TensorFlow", "OpenCV"],
+  "domains": ["AI Engineering", "IoT Development", "Embedded Systems", "Robotics", "Smart Agriculture"]
+}

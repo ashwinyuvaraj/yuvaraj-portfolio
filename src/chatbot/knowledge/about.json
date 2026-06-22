@@ -1,0 +1,27 @@
+{
+  "name": "Yuvaraj T",
+  "title": "AI Engineer | IoT Developer",
+  "email": "aswinyuvaraj333@gmail.com",
+  "phone": "+91 8870257283",
+  "whatsapp": "https://wa.me/918870257283",
+  "location": "Tamil Nadu, India",
+  "summary": "AI Engineer and IoT Developer with hands-on experience in embedded systems, computer vision, machine learning, and IoT-based automation solutions. Proficient in Python, ESP32, Raspberry Pi, and Arduino, with expertise in developing intelligent systems for environmental monitoring, waste management, water conservation, and emergency communication.",
+  "longSummary": "Successfully developed projects including an autonomous lake-cleaning system, an AI-powered waste classification system, a machine learning-based water leakage detection solution, and a LoRa-based emergency alert platform. Passionate about leveraging artificial intelligence and emerging technologies to develop innovative, scalable, and impactful real-world solutions.",
+  "education": {
+    "degree": "B.Tech, Artificial Intelligence and Data Science",
+    "institution": "Anna University",
+    "duration": "2021 – 2025",
+    "cgpa": "7.61"
+  },
+  "stats": {
+    "projects": "30+",
+    "internships": "4+",
+    "studentsCoordinated": "400+",
+    "cgpa": "7.61"
+  },
+  "availability": "Available for opportunities",
+  "social": {
+    "github": "https://github.com/yuvaraj-t",
+    "linkedin": "https://linkedin.com/in/yuvaraj-t"
+  }
+}

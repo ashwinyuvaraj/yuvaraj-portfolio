@@ -1,0 +1,24 @@
+{
+  "achievements": [
+    {
+      "title": "Organized a 24-Hour Inter-College Hackathon",
+      "description": "Led end-to-end planning and execution of a 24-hour hackathon bringing together students across colleges. Managed logistics, judging, and coordination for the full event.",
+      "type": "Leadership"
+    },
+    {
+      "title": "Hydrabug at TN Startup Thiruvizha 2024",
+      "description": "Showcased the autonomous lake-cleaning boat to Tamil Nadu's startup ecosystem at TN Startup Thiruvizha 2024, one of the state's premier startup showcases.",
+      "type": "Innovation"
+    },
+    {
+      "title": "Multiple AI & IoT Solutions Developed",
+      "description": "Designed and deployed several independent AI and IoT systems addressing real environmental problems — from waste management to water conservation and disaster communication.",
+      "type": "Technical"
+    },
+    {
+      "title": "Managed 400+ Students as Administrative Manager",
+      "description": "Coordinated operations for 400+ students across 5 colleges as Administrative Manager at Dreamdaa, building strong leadership and organizational skills.",
+      "type": "Leadership"
+    }
+  ]
+}

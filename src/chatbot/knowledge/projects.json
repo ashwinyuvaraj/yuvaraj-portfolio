@@ -1,0 +1,47 @@
+{
+  "projects": [
+    {
+      "id": "hydrabug",
+      "title": "Hydrabug",
+      "subtitle": "AI-Based Autonomous Lake Cleaning Boat",
+      "description": "An autonomous boat that navigates lake surfaces, identifies floating waste using computer vision, and collects it without human intervention. Presented at TN Startup Thiruvizha 2024.",
+      "tech": ["Python", "OpenCV", "CNN", "ESP32", "Arduino", "Raspberry Pi"],
+      "features": ["Autonomous navigation", "Waste detection using CNN", "Computer vision pipeline", "Lake cleaning automation"],
+      "presented": "TN Startup Thiruvizha 2024",
+      "category": "Robotics",
+      "highlights": "Showcased to Tamil Nadu's startup ecosystem at TN Startup Thiruvizha 2024. The boat uses a CNN-based vision model to detect floating debris."
+    },
+    {
+      "id": "smart-dustbin",
+      "title": "Smart Dustbin",
+      "subtitle": "AI Waste Classification System",
+      "description": "A smart bin that uses a trained CNN model to classify waste as biodegradable or non-biodegradable in real time and automatically opens the matching compartment.",
+      "tech": ["TensorFlow", "CNN", "OpenCV", "Arduino", "ESP32"],
+      "features": ["Real-time waste classification", "Biodegradable/Non-biodegradable detection", "Automatic lid opening", "CNN model inference"],
+      "category": "Computer Vision",
+      "highlights": "Uses TensorFlow and OpenCV for on-device inference, automatically sorting waste without human input."
+    },
+    {
+      "id": "water-leakage-detection",
+      "title": "Water Leakage Detection",
+      "subtitle": "ML-Based Leak Detection & Monitoring",
+      "description": "A sensor-driven system that detects water leakage patterns using a Random Forest model and surfaces live status through a monitoring dashboard with mobile control.",
+      "tech": ["Machine Learning", "Random Forest", "ESP32", "Arduino"],
+      "features": ["Leak detection via ML", "Monitoring dashboard", "Mobile control", "Sensor data analysis"],
+      "category": "Smart Systems",
+      "highlights": "Uses Random Forest to analyze sensor patterns and detect leaks before they escalate, with a real-time dashboard."
+    },
+    {
+      "id": "lora-emergency-alert",
+      "title": "LoRa Emergency Alert System",
+      "subtitle": "Off-Grid Disaster Communication",
+      "description": "A long-range emergency alert platform that shares GPS location and distress signals over LoRa, enabling communication during disasters when cellular networks are down.",
+      "tech": ["LoRa", "ESP32", "GPS"],
+      "features": ["Emergency alerts", "GPS location sharing", "Disaster communication", "Works without cellular networks"],
+      "category": "Embedded Systems",
+      "highlights": "Enables off-grid SOS communication using LoRa radio. Ideal for disaster zones with no cellular coverage."
+    }
+  ],
+  "totalProjects": "30+",
+  "categories": ["Robotics", "Computer Vision", "Smart Systems", "Embedded Systems", "IoT", "AI", "Smart Agriculture"]
+}
