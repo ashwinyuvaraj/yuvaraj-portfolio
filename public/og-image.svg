@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#292966"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.4"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5C5C99" stroke-width="0.5" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <path d="M120,420 L220,420 L260,340 L320,480 L380,360 L440,440 L500,420 L620,420 L680,330 L740,420 L900,420"
+        stroke="#CCCCFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+  <circle cx="680" cy="330" r="7" fill="#CCCCFF"/>
+  <text x="120" y="220" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">Yuvaraj T</text>
+  <text x="120" y="280" font-family="monospace" font-size="30" letter-spacing="2" fill="#A3A3CC">AI ENGINEER · IOT DEVELOPER</text>
+  <text x="120" y="340" font-family="Arial, sans-serif" font-size="22" fill="#CCCCFF" opacity="0.85">Computer Vision · Embedded Systems · Autonomous Robotics</text>
+</svg>
